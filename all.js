@@ -26191,7 +26191,8 @@
             is_cloud_doc_auth: "False"
           },
           new UnionParam("extract_type", false, [new StructParam("markdown", false, [new BoolParam("enable_ocr", true), new BoolParam("embed_images", true)]), new StructParam("text", false, []), new StructParam("ocr", false, []), new StructParam("transcript", false, [new UnionParam("timestamp_level", true, [new VoidParam("sentence"), new VoidParam("word")]), new TextParam("included_special_words", true), new TextParam("audio_language", true)]), new StructParam("keyframes", false, [new FloatParam("scene_change_threshold", true), new BoolParam("include_images", true)])]),
-          new UnionParam("file_id_or_url", true, [new TextParam("file_id", false), new TextParam("url", false), new TextParam("path", false)])
+          new UnionParam("file_id_or_url", true, [new TextParam("file_id", false), new TextParam("url", false), new TextParam("path", false)]),
+          new TextParam("url_file_type", true)
         );
         const riviera_extract_async_check_endpt = new Endpoint(
           "riviera",
