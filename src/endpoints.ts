@@ -1522,7 +1522,8 @@ namespace Endpoints {
             is_cloud_doc_auth: "False",
         },
         new Utils.UnionParam("extract_type", false, [new Utils.StructParam("markdown", false, [new Utils.BoolParam("enable_ocr", true), new Utils.BoolParam("embed_images", true)]), new Utils.StructParam("text", false, []), new Utils.StructParam("ocr", false, []), new Utils.StructParam("transcript", false, [new Utils.UnionParam("timestamp_level", true, [new Utils.VoidParam("sentence"), new Utils.VoidParam("word")]), new Utils.TextParam("included_special_words", true), new Utils.TextParam("audio_language", true)]), new Utils.StructParam("keyframes", false, [new Utils.FloatParam("scene_change_threshold", true), new Utils.BoolParam("include_images", true)])]),
-        new Utils.UnionParam("file_id_or_url", true, [new Utils.TextParam("file_id", false), new Utils.TextParam("url", false), new Utils.TextParam("path", false)])
+        new Utils.UnionParam("file_id_or_url", true, [new Utils.TextParam("file_id", false), new Utils.TextParam("url", false), new Utils.TextParam("path", false)]),
+        new Utils.TextParam("url_file_type", true)
     );
     const riviera_extract_async_check_endpt = new Utils.Endpoint("riviera", "extract_async/check",
         {
